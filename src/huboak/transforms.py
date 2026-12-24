@@ -180,6 +180,48 @@ class OAKS:
     def transform(self, x) -> np.ndarray:
         return self(x)
 
+    def inverse_scalar(self, y: float) -> float:
+        if not np.isfinite(y):
+            return float("nan")
+        if self.degenerate:
+            return float(self.ut[0])
+
+        z_lo, z_hi = float(self.uz[0]), float(self.uz[-1])
+        x_lo, x_hi = float(self.ut[0]), float(self.ut[-1])
+
+        if y < z_lo:
+            return x_lo + (y - z_lo) / self.cL
+        if y > z_hi:
+            return x_hi + (y - z_hi) / self.cR
+
+        f_lo = float(self.pch(x_lo)) - y
+        f_hi = float(self.pch(x_hi)) - y
+        if f_lo == 0.0:
+            return x_lo
+        if f_hi == 0.0:
+            return x_hi
+
+        return float(
+            optimize.brentq(
+                lambda xv: float(self.pch(xv)) - y,
+                x_lo,
+                x_hi,
+                xtol=1e-13,
+                rtol=1e-13,
+                maxiter=500,
+            )
+        )
+
+    def inverse(self, y) -> np.ndarray:
+        arr = np.asarray(y, dtype=float)
+        out = np.full(arr.shape, np.nan, dtype=float)
+        mask = np.isfinite(arr)
+        if np.any(mask):
+            flat = arr[mask].ravel()
+            inv_flat = np.array([self.inverse_scalar(float(v)) for v in flat], dtype=float)
+            out[mask] = inv_flat.reshape(arr[mask].shape)
+        return out
+
 
 def fit_yj(tr):
     clean = _clean_train(tr)
