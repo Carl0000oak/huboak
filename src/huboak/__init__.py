@@ -1,3 +1,10 @@
+from importlib.metadata import PackageNotFoundError, version
+
+try:
+    __version__ = version("huboak")
+except PackageNotFoundError:
+    __version__ = "0.2.0"
+
 from .transforms import (
     OAKQ,
     OAKS,
@@ -21,6 +28,7 @@ from .scenarios import (
 )
 
 __all__ = [
+    "__version__",
     "OAKQ",
     "OAKS",
     "fit_yj",
