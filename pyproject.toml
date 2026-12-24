@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "huboak"
-version = "0.1.0"
+version = "0.2.0"
 description = "Order-preserving, Anchored, Knot-based (OAK) quantile normalizations and reproducible benchmarks"
 readme = "README.md"
 requires-python = ">=3.10"
