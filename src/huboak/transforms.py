@@ -60,7 +60,9 @@ class OAKQ:
             ),
         )
         g = np.arcsinh(v / self.s)
-        return ph * (1.0 + g if self.star else g)
+        f = (1.0 + g) if self.star else g
+        # CORREÇÃO 1: sinal explícito garante monotonicidade para x < q2.
+        return np.sign(x - self.q2) * np.abs(ph) * f
 
     def __call__(self, x) -> np.ndarray:
         arr = np.asarray(x, dtype=float)
@@ -76,7 +78,8 @@ class OAKQ:
     def inverse_scalar(self, y: float) -> float:
         if not np.isfinite(y):
             return float("nan")
-        if y == 0.0 and not self.star:
+        # CORREÇÃO 2: y == 0 -> q2 para ambos star=False e star=True.
+        if y == 0.0:
             return float(self.q2)
         if self.degenerate:
             return float(self.q2)
@@ -102,8 +105,9 @@ class OAKQ:
             return lo
         if abs(f_hi) == 0.0:
             return hi
+        # CORREÇÃO 3: bracketing falho retorna NaN (não mascara com q2).
         if f_lo * f_hi > 0:
-            return float(np.clip(self.q2, lo, hi))
+            return float("nan")
 
         return float(
             optimize.brentq(
@@ -234,7 +238,8 @@ def fit_yj(tr):
 def fit_bc(tr):
     clean = _clean_train(tr)
     q25, q75 = np.percentile(clean, [25.0, 75.0])
-    shift = -float(clean.min()) + 0.01 * max(float(q75 - q25), 1e-6)
+    # CORREÇÃO 4: shift nunca negativo (evita distorcer dados positivos).
+    shift = max(0.0, -float(clean.min()) + 0.01 * max(float(q75 - q25), 1e-6))
     shifted = np.maximum(clean + shift, 1e-8)
     if np.allclose(shifted, shifted[0]):
         return lambda x: np.where(np.isfinite(x), 0.0, np.nan)
