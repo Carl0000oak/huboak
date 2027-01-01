@@ -9,3 +9,4 @@ pip install -e .
 python benchmarks/run_benchmark.py --reps 25 --m-test 200 --include-synthetic
 pytest -q
 ```
+
