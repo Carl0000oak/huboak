@@ -2,7 +2,7 @@ Package: huboak
 Type: Package
 Title: Order-Preserving, Anchored, Knot-Based (OAK) Normalizations
 Version: 0.1.0
-Authors@R: person("Andre", "Carl Oak", role = c("aut", "cre"))
+Authors@R: person("Andre", "Carl Oak", email = "carl_oak@users.noreply.github.com", role = c("aut", "cre"))
 Description: R implementation of OAK-Q, OAK-Q*, and OAK-S quantile normalizations,
     baseline wrappers, round-trip inverse checks, and entropy-logged out-of-sample
     benchmarks without fixed set.seed.
