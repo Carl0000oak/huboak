@@ -1,18 +1,49 @@
 [build-system]
-requires = ["setuptools>=68"]
+requires = ["setuptools>=68", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "huboak"
-version = "0.2.1"
-description = "Order-preserving, Anchored, Knot-based (OAK) quantile normalizations and reproducible benchmarks"
+version = "0.2.2"
+description = "Order-preserving, Anchored, Knot-based (OAK) quantile normalizations and reproducible benchmarks (Python + R)"
 readme = "README.md"
-requires-python = ">=3.10"
-dependencies = [
-    "numpy>=1.24",
-    "scipy>=1.10",
-    "pandas>=2.0",
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+  {name = "Andre Carl Oak", email = "carl_oak@users.noreply.github.com"}
 ]
+keywords = ["statistics", "normalization", "quantiles", "benchmarks", "r-package"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Topic :: Scientific/Engineering :: Mathematics",
+]
+dependencies = [
+  "numpy>=1.20",
+  "scipy>=1.7",
+  "pandas>=2.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=7.0",
+  "build>=1.0",
+  "twine>=5.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/Carl0000oak/huboak"
+Repository = "https://github.com/Carl0000oak/huboak"
+Issues = "https://github.com/Carl0000oak/huboak/issues"
 
 [tool.setuptools.packages.find]
 where = ["src"]
+include = ["huboak*"]
+
+[tool.setuptools.package-data]
+huboak = ["py.typed"]
+
+[tool.setuptools]
+include-package-data = true

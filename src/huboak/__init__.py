@@ -6,7 +6,7 @@ try:
 except PackageNotFoundError:
     # CORREÇÃO 6: levanta exceção em vez de mascarar com "0.2.0".
     raise PackageNotFoundError(
-        "huboak não está instalado. Instale com: pip install huboak==0.2.1"
+        "huboak não está instalado. Instale com: pip install huboak==0.2.2"
     )
 
 from .transforms import (
