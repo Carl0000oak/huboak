@@ -1,9 +1,13 @@
+"""huboak — Anchored, order-preserving, knot-based normalizations."""
 from importlib.metadata import PackageNotFoundError, version
 
 try:
     __version__ = version("huboak")
 except PackageNotFoundError:
-    __version__ = "0.2.0"
+    # CORREÇÃO 6: levanta exceção em vez de mascarar com "0.2.0".
+    raise PackageNotFoundError(
+        "huboak não está instalado. Instale com: pip install huboak==0.2.1"
+    )
 
 from .transforms import (
     OAKQ,
@@ -19,6 +23,7 @@ from .metrics import (
     ad_stat,
     shapiro_p,
     roundtrip_rel_err,
+    pearson_p_df,  # CORREÇÃO 5: nova métrica
 )
 from .scenarios import (
     SIMULATED_SCENARIOS,
@@ -40,6 +45,7 @@ __all__ = [
     "ad_stat",
     "shapiro_p",
     "roundtrip_rel_err",
+    "pearson_p_df",
     "SIMULATED_SCENARIOS",
     "SYNTHETIC_SCENARIOS",
     "ALL_SCENARIOS",
