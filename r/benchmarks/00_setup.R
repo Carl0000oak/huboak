@@ -1,7 +1,6 @@
 suppressPackageStartupMessages({
   library(reticulate)
   has_bestnorm <- requireNamespace("bestNormalize", quietly = TRUE)
-  has_cellwise <- requireNamespace("cellWise", quietly = TRUE)
 })
 
 achar_python <- function() {
@@ -89,13 +88,6 @@ fit_apply <- function(method, x_tr, x_ev) {
       ev <- py_eval_1d(fn, x_ev)
       inv_tr <- inversa_numerica_py(fn, tr, x_tr)
       return(list(ok = TRUE, tr = tr, ev = ev, inv_tr = inv_tr))
-    }
-    if (method == "RewML") {
-      if (!has_cellwise) stop("cellWise nao instalado")
-      est <- cellWise::estTransfo(x_tr, type = "YJ")
-      tr <- as.numeric(cellWise::transfo(x_tr, est)$Y)
-      ev <- as.numeric(cellWise::transfo(x_ev, est)$Y)
-      return(list(ok = TRUE, tr = tr, ev = ev, inv_tr = rep(NA_real_, length(tr))))
     }
     stop("Metodo desconhecido: ", method)
   }, error = function(e) {

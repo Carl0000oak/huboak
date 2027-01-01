@@ -1,5 +1,5 @@
 # Benchmark sem set.seed fixo; registra entropia do lote em run_entropy
-run_huboak_r <- function(reps = 25L, m_test = 200L, include_synthetic = TRUE, out_dir = "results") {
+run_benchmark_suite <- function(reps = 25L, m_test = 200L, include_synthetic = TRUE, out_dir = "results") {
   # Forca entropia fresca do sistema sem set.seed fixo
   if (exists(".Random.seed", envir = .GlobalEnv)) rm(".Random.seed", envir = .GlobalEnv)
   runif(1L)
