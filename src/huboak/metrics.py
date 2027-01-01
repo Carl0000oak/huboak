@@ -50,3 +50,31 @@ def roundtrip_rel_err(original, reconstructed) -> float:
     if not np.any(mask):
         return float("nan")
     return float(np.max(np.abs(xr[mask] - x[mask]) / (1.0 + np.abs(x[mask]))))
+
+
+# CORREÇÃO 5: nova métrica P/df (não existia no huboak).
+def pearson_p_df(z, max_bins: int = 10) -> float:
+    """Pearson/df statistic with robust median/MAD standardization.
+
+    Scale-invariant version of the Pearson chi-square goodness-of-fit
+    statistic for normality, using ``max_bins`` equiprobable bins on the
+    standard normal quantiles. Returns ``nan`` if the sample is too small.
+    """
+    arr = np.asarray(z, dtype=float)
+    finite = arr[np.isfinite(arr)]
+    n = finite.size
+    if n < 15:
+        return float("nan")
+    med = float(np.median(finite))
+    sc = float(stats.median_abs_deviation(finite, scale="normal"))
+    if not np.isfinite(sc) or sc <= 1e-12:
+        med = float(np.mean(finite))
+        sc = float(np.std(finite, ddof=1))
+        if not np.isfinite(sc) or sc <= 1e-12:
+            return float("nan")
+    zs = (finite - med) / sc
+    k = min(max_bins, max(3, int(n // 5)))
+    breaks = stats.norm.ppf(np.linspace(0.0, 1.0, k + 1))
+    obs, _ = np.histogram(zs, bins=breaks)
+    exp_n = n / k
+    return float(np.sum((obs - exp_n) ** 2 / exp_n) / (k - 1))
