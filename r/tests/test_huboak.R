@@ -1,7 +1,7 @@
 source_all <- function(root = ".") {
   for (f in list.files(file.path(root, "R"), pattern = "\\.R$", full.names = TRUE)) source(f)
 }
-source_all(".")
+if (dir.exists("R")) { source_all(".") } else { library(huboak) }
 
 tr <- stats::rnorm(200)
 for (star in c(FALSE, TRUE)) {
