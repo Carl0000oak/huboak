@@ -6,7 +6,7 @@ run_benchmark_suite <- function(reps = 25L, m_test = 200L, include_synthetic = T
   run_entropy <- paste(format(Sys.time(), "%Y%m%dT%H%M%S"), paste(sample.int(1e7, 2L), collapse = "-"), sep = "_")
 
   scenarios <- if (isTRUE(include_synthetic)) ALL_SCENARIOS else SIMULATED_SCENARIOS
-  ns <- c(100L, 500L)
+  ns <- c(50L, 100L, 1000L, 10000L)
   rows <- list()
   rt_rows <- list()
   idx <- 1L; rt_idx <- 1L

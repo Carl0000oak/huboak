@@ -25,10 +25,9 @@ ad_stat <- function(z) {
 }
 
 shapiro_p <- function(z) {
-  zf <- z[is.finite(z)]
-  if (length(zf) < 3L || length(zf) > 5000L) return(NA_real_)
-  if (stats::sd(zf) == 0) return(NA_real_)
-  stats::shapiro.test(zf)$p.value
+  z <- z[is.finite(z)]
+  if (length(z) < 3L || length(z) > 5000L) return(NA_real_)
+  stats::shapiro.test(z)$p.value
 }
 
 roundtrip_rel_err <- function(original, reconstructed) {
