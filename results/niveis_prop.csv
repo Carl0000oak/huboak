@@ -1,0 +1,464 @@
+"cenario","n","metodo","nivel","n_rep","n_total","pct"
+"Bimodal",100,"BoxCox","C",25,25,100
+"Bimodal",100,"OAK-Q","B",5,25,20
+"Bimodal",100,"OAK-Q","A",10,25,40
+"Bimodal",100,"OAK-Q","C",10,25,40
+"Bimodal",100,"OAK-Q*","B",7,25,28
+"Bimodal",100,"OAK-Q*","C",2,25,8
+"Bimodal",100,"OAK-Q*","A",16,25,64
+"Bimodal",100,"OAK-S (K=9)","A",6,25,24
+"Bimodal",100,"OAK-S (K=9)","C",14,25,56
+"Bimodal",100,"OAK-S (K=9)","B",5,25,20
+"Bimodal",100,"ORQ","B",7,25,28
+"Bimodal",100,"ORQ","C",10,25,40
+"Bimodal",100,"ORQ","A",8,25,32
+"Bimodal",100,"YJ","C",25,25,100
+"Bimodal",1000,"BoxCox","C",25,25,100
+"Bimodal",1000,"OAK-Q","B",3,25,12
+"Bimodal",1000,"OAK-Q","A",17,25,68
+"Bimodal",1000,"OAK-Q","C",5,25,20
+"Bimodal",1000,"OAK-Q*","B",3,25,12
+"Bimodal",1000,"OAK-Q*","C",7,25,28
+"Bimodal",1000,"OAK-Q*","A",15,25,60
+"Bimodal",1000,"OAK-S (K=9)","B",3,25,12
+"Bimodal",1000,"OAK-S (K=9)","A",22,25,88
+"Bimodal",1000,"ORQ","A",23,25,92
+"Bimodal",1000,"ORQ","B",2,25,8
+"Bimodal",1000,"YJ","C",25,25,100
+"Bimodal",10000,"BoxCox","C",25,25,100
+"Bimodal",10000,"OAK-Q","C",2,25,8
+"Bimodal",10000,"OAK-Q","A",20,25,80
+"Bimodal",10000,"OAK-Q","B",3,25,12
+"Bimodal",10000,"OAK-Q*","B",5,25,20
+"Bimodal",10000,"OAK-Q*","A",9,25,36
+"Bimodal",10000,"OAK-Q*","C",11,25,44
+"Bimodal",10000,"OAK-S (K=9)","A",19,25,76
+"Bimodal",10000,"OAK-S (K=9)","C",1,25,4
+"Bimodal",10000,"OAK-S (K=9)","B",5,25,20
+"Bimodal",10000,"ORQ","A",23,25,92
+"Bimodal",10000,"ORQ","C",1,25,4
+"Bimodal",10000,"ORQ","B",1,25,4
+"Bimodal",10000,"YJ","C",25,25,100
+"Bimodal",50,"BoxCox","C",25,25,100
+"Bimodal",50,"OAK-Q","C",15,25,60
+"Bimodal",50,"OAK-Q","A",9,25,36
+"Bimodal",50,"OAK-Q","B",1,25,4
+"Bimodal",50,"OAK-Q*","C",8,25,32
+"Bimodal",50,"OAK-Q*","A",11,25,44
+"Bimodal",50,"OAK-Q*","B",6,25,24
+"Bimodal",50,"OAK-S (K=9)","C",22,25,88
+"Bimodal",50,"OAK-S (K=9)","B",2,25,8
+"Bimodal",50,"OAK-S (K=9)","A",1,25,4
+"Bimodal",50,"ORQ","B",3,25,12
+"Bimodal",50,"ORQ","C",19,25,76
+"Bimodal",50,"ORQ","A",3,25,12
+"Bimodal",50,"YJ","C",25,25,100
+"Chi2(1)",100,"BoxCox","B",1,25,4
+"Chi2(1)",100,"BoxCox","C",24,25,96
+"Chi2(1)",100,"OAK-Q","C",25,25,100
+"Chi2(1)",100,"OAK-Q*","C",25,25,100
+"Chi2(1)",100,"OAK-S (K=9)","A",2,25,8
+"Chi2(1)",100,"OAK-S (K=9)","C",20,25,80
+"Chi2(1)",100,"OAK-S (K=9)","B",3,25,12
+"Chi2(1)",100,"ORQ","B",2,25,8
+"Chi2(1)",100,"ORQ","A",7,25,28
+"Chi2(1)",100,"ORQ","C",16,25,64
+"Chi2(1)",100,"YJ","C",25,25,100
+"Chi2(1)",1000,"BoxCox","B",6,25,24
+"Chi2(1)",1000,"BoxCox","A",1,25,4
+"Chi2(1)",1000,"BoxCox","C",18,25,72
+"Chi2(1)",1000,"OAK-Q","C",25,25,100
+"Chi2(1)",1000,"OAK-Q*","C",25,25,100
+"Chi2(1)",1000,"OAK-S (K=9)","B",6,25,24
+"Chi2(1)",1000,"OAK-S (K=9)","A",19,25,76
+"Chi2(1)",1000,"ORQ","A",23,25,92
+"Chi2(1)",1000,"ORQ","C",1,25,4
+"Chi2(1)",1000,"ORQ","B",1,25,4
+"Chi2(1)",1000,"YJ","C",25,25,100
+"Chi2(1)",10000,"BoxCox","B",4,25,16
+"Chi2(1)",10000,"BoxCox","C",21,25,84
+"Chi2(1)",10000,"OAK-Q","C",25,25,100
+"Chi2(1)",10000,"OAK-Q*","C",25,25,100
+"Chi2(1)",10000,"OAK-S (K=9)","C",1,25,4
+"Chi2(1)",10000,"OAK-S (K=9)","B",3,25,12
+"Chi2(1)",10000,"OAK-S (K=9)","A",21,25,84
+"Chi2(1)",10000,"ORQ","A",24,25,96
+"Chi2(1)",10000,"ORQ","B",1,25,4
+"Chi2(1)",10000,"YJ","C",25,25,100
+"Chi2(1)",50,"BoxCox","C",23,25,92
+"Chi2(1)",50,"BoxCox","B",2,25,8
+"Chi2(1)",50,"OAK-Q","C",25,25,100
+"Chi2(1)",50,"OAK-Q*","C",25,25,100
+"Chi2(1)",50,"OAK-S (K=9)","B",1,25,4
+"Chi2(1)",50,"OAK-S (K=9)","C",24,25,96
+"Chi2(1)",50,"ORQ","B",3,25,12
+"Chi2(1)",50,"ORQ","A",1,25,4
+"Chi2(1)",50,"ORQ","C",21,25,84
+"Chi2(1)",50,"YJ","C",25,25,100
+"ExtremeScale1e6",100,"BoxCox","B",2,25,8
+"ExtremeScale1e6",100,"BoxCox","C",6,25,24
+"ExtremeScale1e6",100,"BoxCox","A",17,25,68
+"ExtremeScale1e6",100,"OAK-Q","C",25,25,100
+"ExtremeScale1e6",100,"OAK-Q*","B",2,25,8
+"ExtremeScale1e6",100,"OAK-Q*","A",5,25,20
+"ExtremeScale1e6",100,"OAK-Q*","C",18,25,72
+"ExtremeScale1e6",100,"OAK-S (K=9)","A",6,25,24
+"ExtremeScale1e6",100,"OAK-S (K=9)","B",4,25,16
+"ExtremeScale1e6",100,"OAK-S (K=9)","C",15,25,60
+"ExtremeScale1e6",100,"ORQ","B",4,25,16
+"ExtremeScale1e6",100,"ORQ","A",7,25,28
+"ExtremeScale1e6",100,"ORQ","C",14,25,56
+"ExtremeScale1e6",100,"YJ","A",24,25,96
+"ExtremeScale1e6",100,"YJ","C",1,25,4
+"ExtremeScale1e6",1000,"BoxCox","A",25,25,100
+"ExtremeScale1e6",1000,"OAK-Q","C",25,25,100
+"ExtremeScale1e6",1000,"OAK-Q*","B",4,25,16
+"ExtremeScale1e6",1000,"OAK-Q*","A",16,25,64
+"ExtremeScale1e6",1000,"OAK-Q*","C",5,25,20
+"ExtremeScale1e6",1000,"OAK-S (K=9)","A",24,25,96
+"ExtremeScale1e6",1000,"OAK-S (K=9)","B",1,25,4
+"ExtremeScale1e6",1000,"ORQ","C",2,25,8
+"ExtremeScale1e6",1000,"ORQ","A",23,25,92
+"ExtremeScale1e6",1000,"YJ","B",2,25,8
+"ExtremeScale1e6",1000,"YJ","A",23,25,92
+"ExtremeScale1e6",10000,"BoxCox","A",23,25,92
+"ExtremeScale1e6",10000,"BoxCox","C",1,25,4
+"ExtremeScale1e6",10000,"BoxCox","B",1,25,4
+"ExtremeScale1e6",10000,"OAK-Q","C",23,25,92
+"ExtremeScale1e6",10000,"OAK-Q","B",2,25,8
+"ExtremeScale1e6",10000,"OAK-Q*","A",21,25,84
+"ExtremeScale1e6",10000,"OAK-Q*","C",2,25,8
+"ExtremeScale1e6",10000,"OAK-Q*","B",2,25,8
+"ExtremeScale1e6",10000,"OAK-S (K=9)","A",23,25,92
+"ExtremeScale1e6",10000,"OAK-S (K=9)","B",1,25,4
+"ExtremeScale1e6",10000,"OAK-S (K=9)","C",1,25,4
+"ExtremeScale1e6",10000,"ORQ","A",23,25,92
+"ExtremeScale1e6",10000,"ORQ","C",1,25,4
+"ExtremeScale1e6",10000,"ORQ","B",1,25,4
+"ExtremeScale1e6",10000,"YJ","C",1,25,4
+"ExtremeScale1e6",10000,"YJ","A",23,25,92
+"ExtremeScale1e6",10000,"YJ","B",1,25,4
+"ExtremeScale1e6",50,"BoxCox","A",18,25,72
+"ExtremeScale1e6",50,"BoxCox","C",2,25,8
+"ExtremeScale1e6",50,"BoxCox","B",5,25,20
+"ExtremeScale1e6",50,"OAK-Q","C",25,25,100
+"ExtremeScale1e6",50,"OAK-Q*","C",20,25,80
+"ExtremeScale1e6",50,"OAK-Q*","B",2,25,8
+"ExtremeScale1e6",50,"OAK-Q*","A",3,25,12
+"ExtremeScale1e6",50,"OAK-S (K=9)","B",2,25,8
+"ExtremeScale1e6",50,"OAK-S (K=9)","C",19,25,76
+"ExtremeScale1e6",50,"OAK-S (K=9)","A",4,25,16
+"ExtremeScale1e6",50,"ORQ","B",5,25,20
+"ExtremeScale1e6",50,"ORQ","A",1,25,4
+"ExtremeScale1e6",50,"ORQ","C",19,25,76
+"ExtremeScale1e6",50,"YJ","A",25,25,100
+"Gamma(2)",100,"BoxCox","B",5,25,20
+"Gamma(2)",100,"BoxCox","A",16,25,64
+"Gamma(2)",100,"BoxCox","C",4,25,16
+"Gamma(2)",100,"OAK-Q","C",25,25,100
+"Gamma(2)",100,"OAK-Q*","C",23,25,92
+"Gamma(2)",100,"OAK-Q*","B",2,25,8
+"Gamma(2)",100,"OAK-S (K=9)","C",15,25,60
+"Gamma(2)",100,"OAK-S (K=9)","A",5,25,20
+"Gamma(2)",100,"OAK-S (K=9)","B",5,25,20
+"Gamma(2)",100,"ORQ","A",5,25,20
+"Gamma(2)",100,"ORQ","B",9,25,36
+"Gamma(2)",100,"ORQ","C",11,25,44
+"Gamma(2)",100,"YJ","A",15,25,60
+"Gamma(2)",100,"YJ","B",6,25,24
+"Gamma(2)",100,"YJ","C",4,25,16
+"Gamma(2)",1000,"BoxCox","B",2,25,8
+"Gamma(2)",1000,"BoxCox","C",1,25,4
+"Gamma(2)",1000,"BoxCox","A",22,25,88
+"Gamma(2)",1000,"OAK-Q","C",25,25,100
+"Gamma(2)",1000,"OAK-Q*","A",11,25,44
+"Gamma(2)",1000,"OAK-Q*","B",1,25,4
+"Gamma(2)",1000,"OAK-Q*","C",13,25,52
+"Gamma(2)",1000,"OAK-S (K=9)","A",19,25,76
+"Gamma(2)",1000,"OAK-S (K=9)","B",4,25,16
+"Gamma(2)",1000,"OAK-S (K=9)","C",2,25,8
+"Gamma(2)",1000,"ORQ","B",1,25,4
+"Gamma(2)",1000,"ORQ","A",22,25,88
+"Gamma(2)",1000,"ORQ","C",2,25,8
+"Gamma(2)",1000,"YJ","B",4,25,16
+"Gamma(2)",1000,"YJ","C",2,25,8
+"Gamma(2)",1000,"YJ","A",19,25,76
+"Gamma(2)",10000,"BoxCox","B",2,25,8
+"Gamma(2)",10000,"BoxCox","A",23,25,92
+"Gamma(2)",10000,"OAK-Q","C",23,25,92
+"Gamma(2)",10000,"OAK-Q","B",2,25,8
+"Gamma(2)",10000,"OAK-Q*","B",3,25,12
+"Gamma(2)",10000,"OAK-Q*","A",18,25,72
+"Gamma(2)",10000,"OAK-Q*","C",4,25,16
+"Gamma(2)",10000,"OAK-S (K=9)","B",1,25,4
+"Gamma(2)",10000,"OAK-S (K=9)","C",1,25,4
+"Gamma(2)",10000,"OAK-S (K=9)","A",23,25,92
+"Gamma(2)",10000,"ORQ","B",2,25,8
+"Gamma(2)",10000,"ORQ","A",22,25,88
+"Gamma(2)",10000,"ORQ","C",1,25,4
+"Gamma(2)",10000,"YJ","B",2,25,8
+"Gamma(2)",10000,"YJ","A",20,25,80
+"Gamma(2)",10000,"YJ","C",3,25,12
+"Gamma(2)",50,"BoxCox","B",2,25,8
+"Gamma(2)",50,"BoxCox","C",10,25,40
+"Gamma(2)",50,"BoxCox","A",13,25,52
+"Gamma(2)",50,"OAK-Q","C",25,25,100
+"Gamma(2)",50,"OAK-Q*","C",21,25,84
+"Gamma(2)",50,"OAK-Q*","B",4,25,16
+"Gamma(2)",50,"OAK-S (K=9)","A",1,25,4
+"Gamma(2)",50,"OAK-S (K=9)","C",20,25,80
+"Gamma(2)",50,"OAK-S (K=9)","B",4,25,16
+"Gamma(2)",50,"ORQ","B",3,25,12
+"Gamma(2)",50,"ORQ","A",2,25,8
+"Gamma(2)",50,"ORQ","C",20,25,80
+"Gamma(2)",50,"YJ","C",4,25,16
+"Gamma(2)",50,"YJ","A",12,25,48
+"Gamma(2)",50,"YJ","B",9,25,36
+"HeavyTies",100,"BoxCox","C",25,25,100
+"HeavyTies",100,"OAK-Q","C",25,25,100
+"HeavyTies",100,"OAK-Q*","C",25,25,100
+"HeavyTies",100,"OAK-S (K=9)","C",25,25,100
+"HeavyTies",100,"ORQ","C",25,25,100
+"HeavyTies",100,"YJ","C",25,25,100
+"HeavyTies",1000,"BoxCox","C",25,25,100
+"HeavyTies",1000,"OAK-Q","C",25,25,100
+"HeavyTies",1000,"OAK-Q*","C",25,25,100
+"HeavyTies",1000,"OAK-S (K=9)","C",25,25,100
+"HeavyTies",1000,"ORQ","C",25,25,100
+"HeavyTies",1000,"YJ","C",25,25,100
+"HeavyTies",10000,"BoxCox","C",25,25,100
+"HeavyTies",10000,"OAK-Q","C",25,25,100
+"HeavyTies",10000,"OAK-Q*","C",25,25,100
+"HeavyTies",10000,"OAK-S (K=9)","C",25,25,100
+"HeavyTies",10000,"ORQ","C",25,25,100
+"HeavyTies",10000,"YJ","C",25,25,100
+"HeavyTies",50,"BoxCox","C",25,25,100
+"HeavyTies",50,"OAK-Q","C",25,25,100
+"HeavyTies",50,"OAK-Q*","C",25,25,100
+"HeavyTies",50,"OAK-S (K=9)","C",25,25,100
+"HeavyTies",50,"ORQ","C",25,25,100
+"HeavyTies",50,"YJ","C",25,25,100
+"Lognormal",100,"BoxCox","C",17,25,68
+"Lognormal",100,"BoxCox","B",1,25,4
+"Lognormal",100,"BoxCox","A",7,25,28
+"Lognormal",100,"OAK-Q","C",25,25,100
+"Lognormal",100,"OAK-Q*","C",25,25,100
+"Lognormal",100,"OAK-S (K=9)","B",2,25,8
+"Lognormal",100,"OAK-S (K=9)","A",7,25,28
+"Lognormal",100,"OAK-S (K=9)","C",16,25,64
+"Lognormal",100,"ORQ","B",2,25,8
+"Lognormal",100,"ORQ","C",14,25,56
+"Lognormal",100,"ORQ","A",9,25,36
+"Lognormal",100,"YJ","C",17,25,68
+"Lognormal",100,"YJ","B",5,25,20
+"Lognormal",100,"YJ","A",3,25,12
+"Lognormal",1000,"BoxCox","C",2,25,8
+"Lognormal",1000,"BoxCox","B",2,25,8
+"Lognormal",1000,"BoxCox","A",21,25,84
+"Lognormal",1000,"OAK-Q","C",25,25,100
+"Lognormal",1000,"OAK-Q*","C",25,25,100
+"Lognormal",1000,"OAK-S (K=9)","A",13,25,52
+"Lognormal",1000,"OAK-S (K=9)","B",5,25,20
+"Lognormal",1000,"OAK-S (K=9)","C",7,25,28
+"Lognormal",1000,"ORQ","B",5,25,20
+"Lognormal",1000,"ORQ","A",20,25,80
+"Lognormal",1000,"YJ","B",4,25,16
+"Lognormal",1000,"YJ","A",2,25,8
+"Lognormal",1000,"YJ","C",19,25,76
+"Lognormal",10000,"BoxCox","A",22,25,88
+"Lognormal",10000,"BoxCox","C",1,25,4
+"Lognormal",10000,"BoxCox","B",2,25,8
+"Lognormal",10000,"OAK-Q","C",25,25,100
+"Lognormal",10000,"OAK-Q*","C",24,25,96
+"Lognormal",10000,"OAK-Q*","B",1,25,4
+"Lognormal",10000,"OAK-S (K=9)","A",22,25,88
+"Lognormal",10000,"OAK-S (K=9)","B",2,25,8
+"Lognormal",10000,"OAK-S (K=9)","C",1,25,4
+"Lognormal",10000,"ORQ","B",1,25,4
+"Lognormal",10000,"ORQ","A",24,25,96
+"Lognormal",10000,"YJ","C",13,25,52
+"Lognormal",10000,"YJ","A",6,25,24
+"Lognormal",10000,"YJ","B",6,25,24
+"Lognormal",50,"BoxCox","C",18,25,72
+"Lognormal",50,"BoxCox","B",3,25,12
+"Lognormal",50,"BoxCox","A",4,25,16
+"Lognormal",50,"OAK-Q","C",25,25,100
+"Lognormal",50,"OAK-Q*","C",25,25,100
+"Lognormal",50,"OAK-S (K=9)","C",21,25,84
+"Lognormal",50,"OAK-S (K=9)","A",1,25,4
+"Lognormal",50,"OAK-S (K=9)","B",3,25,12
+"Lognormal",50,"ORQ","A",1,25,4
+"Lognormal",50,"ORQ","B",3,25,12
+"Lognormal",50,"ORQ","C",21,25,84
+"Lognormal",50,"YJ","B",8,25,32
+"Lognormal",50,"YJ","C",17,25,68
+"N + 5% outliers",100,"BoxCox","C",25,25,100
+"N + 5% outliers",100,"OAK-Q","C",25,25,100
+"N + 5% outliers",100,"OAK-Q*","C",25,25,100
+"N + 5% outliers",100,"OAK-S (K=9)","B",5,25,20
+"N + 5% outliers",100,"OAK-S (K=9)","A",4,25,16
+"N + 5% outliers",100,"OAK-S (K=9)","C",16,25,64
+"N + 5% outliers",100,"ORQ","B",6,25,24
+"N + 5% outliers",100,"ORQ","A",9,25,36
+"N + 5% outliers",100,"ORQ","C",10,25,40
+"N + 5% outliers",100,"YJ","C",25,25,100
+"N + 5% outliers",1000,"BoxCox","C",25,25,100
+"N + 5% outliers",1000,"OAK-Q","C",25,25,100
+"N + 5% outliers",1000,"OAK-Q*","C",25,25,100
+"N + 5% outliers",1000,"OAK-S (K=9)","C",1,25,4
+"N + 5% outliers",1000,"OAK-S (K=9)","A",21,25,84
+"N + 5% outliers",1000,"OAK-S (K=9)","B",3,25,12
+"N + 5% outliers",1000,"ORQ","A",25,25,100
+"N + 5% outliers",1000,"YJ","C",25,25,100
+"N + 5% outliers",10000,"BoxCox","C",25,25,100
+"N + 5% outliers",10000,"OAK-Q","C",25,25,100
+"N + 5% outliers",10000,"OAK-Q*","C",25,25,100
+"N + 5% outliers",10000,"OAK-S (K=9)","B",5,25,20
+"N + 5% outliers",10000,"OAK-S (K=9)","A",19,25,76
+"N + 5% outliers",10000,"OAK-S (K=9)","C",1,25,4
+"N + 5% outliers",10000,"ORQ","A",24,25,96
+"N + 5% outliers",10000,"ORQ","C",1,25,4
+"N + 5% outliers",10000,"YJ","C",25,25,100
+"N + 5% outliers",50,"BoxCox","C",25,25,100
+"N + 5% outliers",50,"OAK-Q","C",25,25,100
+"N + 5% outliers",50,"OAK-Q*","C",25,25,100
+"N + 5% outliers",50,"OAK-S (K=9)","B",4,25,16
+"N + 5% outliers",50,"OAK-S (K=9)","C",19,25,76
+"N + 5% outliers",50,"OAK-S (K=9)","A",2,25,8
+"N + 5% outliers",50,"ORQ","B",6,25,24
+"N + 5% outliers",50,"ORQ","C",16,25,64
+"N + 5% outliers",50,"ORQ","A",3,25,12
+"N + 5% outliers",50,"YJ","C",25,25,100
+"Normal",100,"BoxCox","C",1,25,4
+"Normal",100,"BoxCox","A",22,25,88
+"Normal",100,"BoxCox","B",2,25,8
+"Normal",100,"OAK-Q","C",25,25,100
+"Normal",100,"OAK-Q*","B",2,25,8
+"Normal",100,"OAK-Q*","A",6,25,24
+"Normal",100,"OAK-Q*","C",17,25,68
+"Normal",100,"OAK-S (K=9)","A",6,25,24
+"Normal",100,"OAK-S (K=9)","C",17,25,68
+"Normal",100,"OAK-S (K=9)","B",2,25,8
+"Normal",100,"ORQ","C",15,25,60
+"Normal",100,"ORQ","A",4,25,16
+"Normal",100,"ORQ","B",6,25,24
+"Normal",100,"YJ","A",18,25,72
+"Normal",100,"YJ","B",4,25,16
+"Normal",100,"YJ","C",3,25,12
+"Normal",1000,"BoxCox","A",22,25,88
+"Normal",1000,"BoxCox","B",2,25,8
+"Normal",1000,"BoxCox","C",1,25,4
+"Normal",1000,"OAK-Q","C",25,25,100
+"Normal",1000,"OAK-Q*","B",4,25,16
+"Normal",1000,"OAK-Q*","A",18,25,72
+"Normal",1000,"OAK-Q*","C",3,25,12
+"Normal",1000,"OAK-S (K=9)","B",1,25,4
+"Normal",1000,"OAK-S (K=9)","A",22,25,88
+"Normal",1000,"OAK-S (K=9)","C",2,25,8
+"Normal",1000,"ORQ","B",1,25,4
+"Normal",1000,"ORQ","C",2,25,8
+"Normal",1000,"ORQ","A",22,25,88
+"Normal",1000,"YJ","C",1,25,4
+"Normal",1000,"YJ","B",2,25,8
+"Normal",1000,"YJ","A",22,25,88
+"Normal",10000,"BoxCox","A",25,25,100
+"Normal",10000,"OAK-Q","A",1,25,4
+"Normal",10000,"OAK-Q","C",23,25,92
+"Normal",10000,"OAK-Q","B",1,25,4
+"Normal",10000,"OAK-Q*","A",25,25,100
+"Normal",10000,"OAK-S (K=9)","A",25,25,100
+"Normal",10000,"ORQ","A",25,25,100
+"Normal",10000,"YJ","A",25,25,100
+"Normal",50,"BoxCox","C",6,25,24
+"Normal",50,"BoxCox","B",7,25,28
+"Normal",50,"BoxCox","A",12,25,48
+"Normal",50,"OAK-Q","C",24,25,96
+"Normal",50,"OAK-Q","B",1,25,4
+"Normal",50,"OAK-Q*","A",3,25,12
+"Normal",50,"OAK-Q*","C",20,25,80
+"Normal",50,"OAK-Q*","B",2,25,8
+"Normal",50,"OAK-S (K=9)","B",3,25,12
+"Normal",50,"OAK-S (K=9)","C",20,25,80
+"Normal",50,"OAK-S (K=9)","A",2,25,8
+"Normal",50,"ORQ","B",6,25,24
+"Normal",50,"ORQ","A",2,25,8
+"Normal",50,"ORQ","C",17,25,68
+"Normal",50,"YJ","A",14,25,56
+"Normal",50,"YJ","B",5,25,20
+"Normal",50,"YJ","C",6,25,24
+"t(3)",100,"BoxCox","C",25,25,100
+"t(3)",100,"OAK-Q","C",25,25,100
+"t(3)",100,"OAK-Q*","C",24,25,96
+"t(3)",100,"OAK-Q*","A",1,25,4
+"t(3)",100,"OAK-S (K=9)","C",18,25,72
+"t(3)",100,"OAK-S (K=9)","A",4,25,16
+"t(3)",100,"OAK-S (K=9)","B",3,25,12
+"t(3)",100,"ORQ","C",18,25,72
+"t(3)",100,"ORQ","B",3,25,12
+"t(3)",100,"ORQ","A",4,25,16
+"t(3)",100,"YJ","C",25,25,100
+"t(3)",1000,"BoxCox","C",24,25,96
+"t(3)",1000,"BoxCox","A",1,25,4
+"t(3)",1000,"OAK-Q","C",25,25,100
+"t(3)",1000,"OAK-Q*","B",3,25,12
+"t(3)",1000,"OAK-Q*","A",5,25,20
+"t(3)",1000,"OAK-Q*","C",17,25,68
+"t(3)",1000,"OAK-S (K=9)","A",14,25,56
+"t(3)",1000,"OAK-S (K=9)","B",1,25,4
+"t(3)",1000,"OAK-S (K=9)","C",10,25,40
+"t(3)",1000,"ORQ","B",3,25,12
+"t(3)",1000,"ORQ","A",19,25,76
+"t(3)",1000,"ORQ","C",3,25,12
+"t(3)",1000,"YJ","A",1,25,4
+"t(3)",1000,"YJ","C",24,25,96
+"t(3)",10000,"BoxCox","B",1,25,4
+"t(3)",10000,"BoxCox","C",23,25,92
+"t(3)",10000,"BoxCox","A",1,25,4
+"t(3)",10000,"OAK-Q","B",2,25,8
+"t(3)",10000,"OAK-Q","C",22,25,88
+"t(3)",10000,"OAK-Q","A",1,25,4
+"t(3)",10000,"OAK-Q*","B",2,25,8
+"t(3)",10000,"OAK-Q*","C",20,25,80
+"t(3)",10000,"OAK-Q*","A",3,25,12
+"t(3)",10000,"OAK-S (K=9)","C",8,25,32
+"t(3)",10000,"OAK-S (K=9)","A",17,25,68
+"t(3)",10000,"ORQ","C",1,25,4
+"t(3)",10000,"ORQ","B",1,25,4
+"t(3)",10000,"ORQ","A",23,25,92
+"t(3)",10000,"YJ","B",1,25,4
+"t(3)",10000,"YJ","A",1,25,4
+"t(3)",10000,"YJ","C",23,25,92
+"t(3)",50,"BoxCox","C",24,25,96
+"t(3)",50,"BoxCox","B",1,25,4
+"t(3)",50,"OAK-Q","C",25,25,100
+"t(3)",50,"OAK-Q*","C",25,25,100
+"t(3)",50,"OAK-S (K=9)","C",23,25,92
+"t(3)",50,"OAK-S (K=9)","A",2,25,8
+"t(3)",50,"ORQ","C",22,25,88
+"t(3)",50,"ORQ","A",1,25,4
+"t(3)",50,"ORQ","B",2,25,8
+"t(3)",50,"YJ","C",25,25,100
+"ZeroInflatedGamma",100,"BoxCox","C",25,25,100
+"ZeroInflatedGamma",100,"OAK-Q","C",25,25,100
+"ZeroInflatedGamma",100,"OAK-Q*","C",25,25,100
+"ZeroInflatedGamma",100,"OAK-S (K=9)","C",25,25,100
+"ZeroInflatedGamma",100,"ORQ","C",25,25,100
+"ZeroInflatedGamma",100,"YJ","C",25,25,100
+"ZeroInflatedGamma",1000,"BoxCox","C",25,25,100
+"ZeroInflatedGamma",1000,"OAK-Q","C",25,25,100
+"ZeroInflatedGamma",1000,"OAK-Q*","C",25,25,100
+"ZeroInflatedGamma",1000,"OAK-S (K=9)","C",25,25,100
+"ZeroInflatedGamma",1000,"ORQ","C",25,25,100
+"ZeroInflatedGamma",1000,"YJ","C",25,25,100
+"ZeroInflatedGamma",10000,"BoxCox","C",25,25,100
+"ZeroInflatedGamma",10000,"OAK-Q","C",25,25,100
+"ZeroInflatedGamma",10000,"OAK-Q*","C",25,25,100
+"ZeroInflatedGamma",10000,"OAK-S (K=9)","C",25,25,100
+"ZeroInflatedGamma",10000,"ORQ","C",25,25,100
+"ZeroInflatedGamma",10000,"YJ","C",25,25,100
+"ZeroInflatedGamma",50,"BoxCox","C",25,25,100
+"ZeroInflatedGamma",50,"OAK-Q","C",25,25,100
+"ZeroInflatedGamma",50,"OAK-Q*","C",25,25,100
+"ZeroInflatedGamma",50,"OAK-S (K=9)","C",25,25,100
+"ZeroInflatedGamma",50,"ORQ","C",25,25,100
+"ZeroInflatedGamma",50,"YJ","C",25,25,100
